@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    
+</head>
+<body>
+    <header>
+        <nav class="nav-desktop" aria-label="menu de navegacion principal de desktop">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-mobile-container">
+            <button 
+              id="menu-toggle" 
+              aria-expanded="false" 
+              aria-controls="menu-list" 
+              aria-label="Abrir menú de navegación">
+              ☰
+            </button>
+            <nav 
+              id="menu-list" 
+              class="nav-mobile" 
+              aria-label="Navegación principal móvil"
+              hidden>
+              <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+              </ul>
+            </nav>
+          </div>
+    </header>
+    
+</body>
+</html>

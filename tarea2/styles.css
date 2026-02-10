@@ -1,0 +1,29 @@
+/* config móvil */
+.nav-desktop {
+    display: none;
+}
+
+.nav-desktop ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    
+}
+  
+.nav-mobile-container {
+    display: block;
+}
+  
+.nav-mobile[hidden] {
+    display: none;
+}
+  
+@media (min-width: 768px) {
+    .nav-desktop {
+        display: block;
+    }
+    
+    .nav-mobile-container {
+        display: none;
+    }
+} 
