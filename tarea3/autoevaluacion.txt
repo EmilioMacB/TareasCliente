@@ -1,0 +1,16 @@
+Autoevaluación - Tarea 3
+
+1. Estructura: Dividí el proyecto en dos páginas HTML distintas (Inicio y Contacto) como solicitaba la rúbrica. 
+Utilicé etiquetas semánticas (header, nav, main, section, article, footer) para definir la jerarquía de la información.
+
+2. Contenido: El contenido refleja mi experiencia real en ingeniería de software, proyectos técnicos y experiencia profesional, 
+adaptado al formato web.
+
+3. Diseño: Implementé un diseño minimalista y profesional usando SCSS. Utilicé variables para mantener la consistencia del color y 
+mixins para asegurar que el diseño sea responsivo (breakpoints para tablet y desktop).
+
+4. Accesibilidad y usabilidad: 
+   - Se removieron los atributos `aria-label` redundantes que sobrescribían el texto visible.
+   - Se agregó un enlace "Skip to main content" para usuarios de teclado.
+   - Se implementaron los estados `:focus-visible` y `:active` en botones y enlaces.
+   - El formulario de contacto incluye validación básica e indicaciones de error vinculadas mediante `aria-live`.
