@@ -1,0 +1,11 @@
+<div class="contenedor-padre">
+    <app-left-panel 
+      [seleccionActual]="elementoSeleccionado" 
+      (elementoClickeado)="alSeleccionarElemento($event)">
+    </app-left-panel>
+  
+    <app-right-panel 
+      [elemento]="elementoSeleccionado" 
+      (limpiarClickeado)="alLimpiarSeleccion()">
+    </app-right-panel>
+  </div>

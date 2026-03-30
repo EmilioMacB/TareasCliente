@@ -1,0 +1,23 @@
+.panel {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 250px;
+  }
+  li {
+    cursor: pointer;
+    padding: 8px;
+    list-style-type: none;
+    margin-bottom: 4px;
+  }
+  li:hover {
+    background-color: #f0f0f0;
+  }
+  /* Clase dinámica para el highlight */
+  .resaltado {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+  }
+  .resaltado:hover {
+    background-color: #0056b3;
+  }

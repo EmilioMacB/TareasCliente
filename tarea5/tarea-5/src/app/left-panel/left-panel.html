@@ -1,0 +1,12 @@
+<div class="panel">
+    <h3>Lista de Obras</h3>
+    <ul>
+      @for (obra of obras; track obra) {
+        <li 
+          (click)="seleccionar(obra)"
+          [class.resaltado]="obra === seleccionActual">
+          {{ obra }}
+        </li>
+      }
+    </ul>
+  </div>

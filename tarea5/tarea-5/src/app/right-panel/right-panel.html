@@ -1,0 +1,10 @@
+<div class="panel">
+    <h3>Detalle del Elemento</h3>
+    
+    @if (elemento) {
+      <p>Título seleccionado: <strong>{{ elemento }}</strong></p>
+      <button (click)="limpiar()">Limpiar selección</button>
+    } @else {
+      <p class="mensaje-vacio">No hay ningún elemento seleccionado. Selecciona una obra de la lista.</p>
+    }
+  </div>
