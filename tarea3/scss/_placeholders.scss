@@ -1,0 +1,12 @@
+@use 'variables' as *;
+
+%focus-visible-state {
+    outline: 3px solid $color-primary;
+    outline-offset: 4px;
+}
+
+%section-spacing {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid $color-border;
+}

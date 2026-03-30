@@ -1,0 +1,180 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+@use 'placeholders' as *;
+@use "sass:color";
+
+
+body {
+    font-family: $font-sans;
+    color: $color-text;
+    background-color: $color-bg;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    padding: 0 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+// Skip link para accesibilidad
+.skip-link {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    background: $color-primary;
+    color: white;
+    padding: 8px;
+    z-index: 100;
+    transition: top 0.2s;
+
+    &:focus {
+        top: 0;
+    }
+}
+
+.main-header {
+    text-align: center;
+    padding: 2rem 0;
+
+    h1 {
+        font-family: $font-main;
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .contacto-lista {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        list-style: none;
+        padding: 0;
+        gap: 15px;
+
+        li:not(:last-child)::after {
+            content: "|";
+            margin-left: 15px;
+            color: $color-text;
+        }
+
+        a {
+            text-decoration: none;
+            color: $color-text;
+            padding: 5px;
+
+            &:hover, &:active {
+                text-decoration: underline;
+                color: $color-primary;
+            }
+
+            &:focus-visible {
+                @extend %focus-visible-state;
+            }
+
+            &[aria-current="page"] {
+                font-weight: bold;
+                border-bottom: 2px solid $color-primary;
+            }
+        }
+    }
+}
+
+section {
+    @extend %section-spacing;
+
+    h2 {
+        font-family: $font-main;
+        color: $color-primary;
+    }
+}
+
+.cv-item {
+    margin-bottom: 1.5rem;
+
+    .fila-cv {
+        @include flex-between;
+        
+        @include respond-to('tablet') {
+            font-size: 1.1rem;
+        }
+
+        &.sublinea {
+            font-size: 0.9em;
+            color: #555;
+            margin-bottom: 0.5rem;
+        }
+    }
+
+    .project-details {
+        margin-top: 0.5rem;
+        padding-left: 1.5rem;
+        font-style: italic;
+    }
+}
+
+// Formulario de Contacto
+.form-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 600px;
+
+    .campo {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+        label {
+            font-weight: bold;
+        }
+
+        input, textarea {
+            padding: 10px;
+            border: 1px solid $color-border;
+            border-radius: 4px;
+            font-family: inherit;
+
+            &:focus {
+                @extend %focus-visible-state;
+            }
+            
+            // Estado inválido si el usuario interactúa y hay error
+            &:user-invalid {
+                border-color: $color-error;
+            }
+        }
+
+        .error-msg {
+            color: $color-error;
+            font-size: 0.85rem;
+            min-height: 1.2em;
+        }
+    }
+
+    .btn-submit {
+        padding: 10px 20px;
+        background-color: $color-text;
+        color: $color-bg;
+        border: none;
+        cursor: pointer;
+        width: fit-content;
+        transition: background-color 0.3s ease;
+
+        &:hover, &:active {
+            background-color: color.mix(#fff, $color-text, 20%);
+        }
+
+        &:focus-visible {
+            @extend %focus-visible-state;
+        }
+    }
+}
+
+.main-footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+    color: #666;
+}

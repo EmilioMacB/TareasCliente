@@ -1,0 +1,21 @@
+@use 'variables' as *;
+
+// @for: Generar tamaños de márgenes dinámicos
+@for $i from 1 through 3 {
+    .mt-#{$i} {
+        margin-top: #{$i}rem;
+    }
+}
+
+// @each: Generar clases utilitarias para colores de texto
+$text-colors: (
+    'primary': $color-primary,
+    'dark': $color-text,
+    'light': #777
+);
+
+@each $name, $color in $text-colors {
+    .text-#{$name} {
+        color: $color;
+    }
+}

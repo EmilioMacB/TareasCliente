@@ -1,0 +1,17 @@
+{
+  "name": "tarea3",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "estilos": "sass scss:css --no-source-map",
+    "estilos:dev": "sass scss:css --watch"
+  },
+  "devDependencies": {
+    "sass": "^1.97.3"
+  }
+}

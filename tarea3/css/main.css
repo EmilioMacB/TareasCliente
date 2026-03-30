@@ -1,0 +1,175 @@
+.main-header .contacto-lista a:focus-visible, .form-contacto .campo input:focus, .form-contacto .campo textarea:focus, .form-contacto .btn-submit:focus-visible {
+  outline: 3px solid #0000ff;
+  outline-offset: 4px;
+}
+
+section {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #cccccc;
+}
+
+.mt-1 {
+  margin-top: 1rem;
+}
+
+.mt-2 {
+  margin-top: 2rem;
+}
+
+.mt-3 {
+  margin-top: 3rem;
+}
+
+.text-primary {
+  color: #0000ff;
+}
+
+.text-dark {
+  color: #333333;
+}
+
+.text-light {
+  color: #777;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+  background-color: #ffffff;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding: 0 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.skip-link {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: #0000ff;
+  color: white;
+  padding: 8px;
+  z-index: 100;
+  transition: top 0.2s;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+.main-header {
+  text-align: center;
+  padding: 2rem 0;
+}
+.main-header h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.main-header .contacto-lista {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  gap: 15px;
+}
+.main-header .contacto-lista li:not(:last-child)::after {
+  content: "|";
+  margin-left: 15px;
+  color: #333333;
+}
+.main-header .contacto-lista a {
+  text-decoration: none;
+  color: #333333;
+  padding: 5px;
+}
+.main-header .contacto-lista a:hover, .main-header .contacto-lista a:active {
+  text-decoration: underline;
+  color: #0000ff;
+}
+.main-header .contacto-lista a[aria-current=page] {
+  font-weight: bold;
+  border-bottom: 2px solid #0000ff;
+}
+
+section h2 {
+  font-family: "Times New Roman", Times, serif;
+  color: #0000ff;
+}
+
+.cv-item {
+  margin-bottom: 1.5rem;
+}
+.cv-item .fila-cv {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+@media (min-width: 768px) {
+  .cv-item .fila-cv {
+    font-size: 1.1rem;
+  }
+}
+.cv-item .fila-cv.sublinea {
+  font-size: 0.9em;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+.cv-item .project-details {
+  margin-top: 0.5rem;
+  padding-left: 1.5rem;
+  font-style: italic;
+}
+
+.form-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 600px;
+}
+.form-contacto .campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.form-contacto .campo label {
+  font-weight: bold;
+}
+.form-contacto .campo input, .form-contacto .campo textarea {
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-family: inherit;
+}
+.form-contacto .campo input:user-invalid, .form-contacto .campo textarea:user-invalid {
+  border-color: #d93025;
+}
+.form-contacto .campo .error-msg {
+  color: #d93025;
+  font-size: 0.85rem;
+  min-height: 1.2em;
+}
+.form-contacto .btn-submit {
+  padding: 10px 20px;
+  background-color: #333333;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  width: fit-content;
+  transition: background-color 0.3s ease;
+}
+.form-contacto .btn-submit:hover, .form-contacto .btn-submit:active {
+  background-color: rgb(91.8, 91.8, 91.8);
+}
+.main-footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+  color: #666;
+}
